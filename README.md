@@ -1,15 +1,14 @@
 Wukong Reforge
 Wukong's staff moveset and armor (from Golden Age) and Vergil's Yamato (from the McKenyu Modpack) for ELDEN RING Reforged (ERR) 2.3.10.1.
 
-This repository only hosts the releases for the updater. There is no source code here.
+This repository only hosts the releases for the launcher. There is no source code here.
 
 Install
 Install ELDEN RING Reforged 2.3.10.1 first.
-Download WukongReforgeUpdater.exe and run it. If Windows shows "Windows protected your PC", click More info → Run anyway.
-The updater finds your ERR folder through Steam. If it doesn't, click Browse and pick the folder that has the Launch ELDEN RING Reforged BAT files.
-Tick the options you want (all optional), then click Install / Update. Close the game first.
-Click Play (offline).
-For later updates, open the updater and click Install / Update again. It downloads only the files that changed. Uninstall puts back every file the updater replaced.
+Download WukongReforgeLauncher.exe and run it. If Windows shows "Windows protected your PC", click More info → Run anyway.
+The launcher finds your ERR folder through Steam. It offers to move itself into that folder and puts a Wukong Reforge shortcut on your desktop. If it can't find the folder, click ERR folder... and pick the folder that has the Launch ELDEN RING Reforged BAT files.
+Tick the options you want (all optional), then click PLAY. The first time, it downloads and installs the mod (close the game first).
+From then on, start the game with the Wukong Reforge shortcut. PLAY checks for updates, installs them, and starts ERR offline / Seamless Co-op. The launcher also updates itself. Uninstall puts back every file it replaced.
 
 Options
 Option	What it does
