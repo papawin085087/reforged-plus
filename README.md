@@ -26,7 +26,7 @@ Reforged Plus and swaps the desktop shortcut). **Uninstall** puts back every fil
 | --- | --- |
 | Potato mode | For slow PCs: no grass, shadows, weather or wet effects |
 | Yamato scabbard script | Yamato's scabbard moves between hand and hip |
-| DisableActionRestrictions, CameraDistance, CameraOffset, Quest log, RemoveVignette, RemoveChromaticAberration, IncreaseAnimationDistance, Processor affinity, ERSS2 | Optional DLL mods |
+| DisableActionRestrictions, CameraDistance, CameraOffset, Quest log, RemoveVignette, RemoveChromaticAberration, IncreaseAnimationDistance, Processor affinity, ERSS2, PostureBar | Optional DLL mods |
 
 Seamless Co-op is included. Set `cooppassword` in `dll\offline\ersc_settings.ini` inside your ERR folder. Use the same
 password as everyone in your group.
